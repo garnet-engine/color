@@ -1,7 +1,7 @@
 name: garnet-color
 description: Garnet engine color helper
 version: 1.0.0
-crystal: 0.30.0
+crystal: ">= 1.19.1"
 license: MIT
 authors:
   - Stephen Belanger <admin@stephenbelanger.com>
