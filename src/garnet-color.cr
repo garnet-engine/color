@@ -177,3 +177,5 @@ struct Garnet::Color
     (value.clamp(0_f32, 1_f32) * 255).round.to_u8
   end
 end
+
+require "./garnet-color/reflect"
